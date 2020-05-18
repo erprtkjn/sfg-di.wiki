@@ -1,0 +1,1 @@
+To run the application, clone it in your repository and run the SfgDiApplication class.
