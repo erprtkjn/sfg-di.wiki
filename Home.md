@@ -13,5 +13,3 @@ We have used all the three ways of injecting dependency:
 * Usage of @Controller annotation to mark spring component as Controller
 * Usage of @Service annotation to mark spring component as Service
 * Usage of @PropertySource to configure multiple properties files.
-
-> To run the application, clone it in your repository and run the SfgDiApplication class.
